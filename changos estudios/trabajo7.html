@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Proyecto</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f5f5f5;
+}
+.container { padding: 40px; }
+img { width: 80%; border-radius: 15px; }
+a {
+    display: inline-block;
+    margin-top: 20px;
+    background: #007BFF;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Proyecto Web</h1>
+<img src="https://picsum.photos/600/400">
+
+<p>
+Descripción del proyecto: diseño moderno, responsive y funcional.
+</p>
+
+<a href="index.html">⬅ Volver</a>
+</div>
+<div class="chatbot">
+    <div class="chat-header" onclick="toggleChat()">💬 Chat</div>
+
+    <div class="chat-body" id="chat-body">
+        <div class="mensaje bot">Hola 👋 soy el asistente de Changos Studios</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="inputChat" placeholder="Escribe..." onkeypress="if(event.key==='Enter') enviarMensaje()">
+        <button onclick="enviarMensaje()">➤</button>
+    </div>
+</div>
+</body>
+</html>

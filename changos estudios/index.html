@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Changos Studios</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button class="dark-btn" onclick="modoOscuro()">🌙</button>
+
+<!-- HERO -->
+<section class="landing">
+    <div id="particles-js"></div>
+
+    <div class="hero-content">
+        <h1>🐵 Changos Studios</h1>
+        <h2 id="typing"></h2>
+
+        <p>Creación de páginas web modernas 🚀</p>
+
+        <div class="menu">
+            <a href="#trabajos" class="btn">Ver trabajos</a>
+            <a href="#contacto" class="btn2">Contacto</a>
+        </div>
+    </div>
+</section>
+
+<!-- TRABAJOS -->
+<section id="trabajos" class="oculto">
+<h2>Nuestros trabajos</h2>
+
+<div class="galeria">
+
+<div class="card"><img src="https://picsum.photos/400/250?1"><p>Tienda online</p><a href="trabajo1.html" class="btn">Leer más</a></div>
+<div class="card"><img src="https://picsum.photos/400/250?2"><p>Web corporativa</p><a href="trabajo2.html" class="btn">Leer más</a></div>
+<div class="card"><img src="https://picsum.photos/400/250?3"><p>Portafolio</p><a href="trabajo3.html" class="btn">Leer más</a></div>
+<div class="card"><img src="https://picsum.photos/400/250?4"><p>Startup</p><a href="trabajo4.html" class="btn">Leer más</a></div>
+<div class="card"><img src="https://picsum.photos/400/250?5"><p>Landing</p><a href="trabajo5.html" class="btn">Leer más</a></div>
+<div class="card"><img src="https://picsum.photos/400/250?6"><p>Blog</p><a href="trabajo6.html" class="btn">Leer más</a></div>
+<div class="card"><img src="https://picsum.photos/400/250?7"><p>App web</p><a href="trabajo7.html" class="btn">Leer más</a></div>
+<div class="card"><img src="https://picsum.photos/400/250?8"><p>Educación</p><a href="trabajo8.html" class="btn">Leer más</a></div>
+
+</div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="oculto">
+<h2>Contáctanos</h2>
+<input type="text" placeholder="Nombre"><br>
+<input type="email" placeholder="Correo"><br>
+<textarea placeholder="Mensaje"></textarea><br>
+<button>Enviar</button>
+</section>
+
+<!-- CHATBOT -->
+<div class="chatbot">
+    <div class="chat-header" onclick="toggleChat()">💬 Chat</div>
+
+    <div class="chat-body" id="chat-body">
+        <div class="mensaje bot">Hola 👋 soy el asistente</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="inputChat" placeholder="Escribe..." onkeypress="if(event.key==='Enter') enviarMensaje()">
+        <button onclick="enviarMensaje()">➤</button>
+    </div>
+</div>
+
+<!-- LIBRERÍA -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<!-- TU SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script src="script.js"></script>
+</body>
+<iframe 
+src="https://www.chatbase.co/chatbot-iframe/ID_DE_TU_BOT"
+width="100%" 
+style="height: 500px; border:none;">
+</iframe>
